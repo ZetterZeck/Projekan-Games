@@ -1,3 +1,5 @@
+//TES SAJA
+
 #include <iostream>
 
 int Perhitungan(int a, int b, char operasi);
